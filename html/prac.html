@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        html, body{
+            min-height: 100%;
+        }
+
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1,h2,h3,p{
+            margin-top: 0;
+        }   
+
+        button{
+            cursor: pointer;
+            border: none;
+        }     
+        button:hover{
+            opacity: 0.7;
+        }
+        main{
+            flex: 1;
+        }
+
+        *{box-sizing: border-box;}
+
+        body{
+            text-align: center;
+        }
+
+        .header{
+            background: gray;
+            color: aquamarine;
+            padding: 20px 20px;
+            text-align: center;
+        }
+        .menu{
+            display: flex;
+            gap: 30px;
+            margin-top: 10px;
+        }
+        a{
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .header, main, footer{
+            padding: 20px;
+        }
+        .cards{
+            display: flex;
+            gap: 80px;
+            width: 700px;
+            margin: 0 auto;
+        }
+
+        .card{
+            width: 200px;
+            border: 1px solid gray;
+            border-radius: 10px;
+            background-color: white;
+            padding: 10px;            
+        }
+        .card:hover{
+            background-color: gray;
+            color: white;
+        }
+        footer{
+            background: grey;
+            color: aquamarine;
+        }
+        footer > div{
+            margin: 0 auto;
+        }
+        footer > p{
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h2>HOME</h2>
+    </header>
+
+    <main>
+        <nav class="menu">
+            <a href="#">위치</a>
+            <a href="#">구조</a>
+            <a href="#">평수</a>
+            <a href="#">가격</a>
+        </nav>
+
+        <h2>HOME INFORMATION</h2>
+        <p>집의 정보를 제공합니다.</p>
+
+        <section class="cards">
+            <article class="card">
+                <h3>위치</h3>
+                <h2>경기도 김포시</h2>
+                <button>자세히</button>
+            </article>
+            <article class="card">
+                <h3>평수</h3>
+                <h2>36평</h2>
+                <button>자세히</button>
+            </article>
+            <article class="card">
+                <h3>가격</h3>
+                <h2>5억 3000만</h2>
+                <button>자세히</button>
+            </article>
+        </section>
+
+        <div>
+            <h2>집 찾기</h2>
+            <input type="text" placeholder="찾고싶은 집 이름을 입력하세요.">
+            <button>검색</button>
+        </div>   
+    </main>
+
+    <footer>
+        <div>
+            <p>HOME</p>
+            <p>이메일: 12345@gmail.com | 전화번호: 010-1234-5678</p>  
+        </div>
+    </footer>
+</body>
+</html>

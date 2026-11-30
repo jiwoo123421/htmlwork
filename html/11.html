@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body{
+            margin: 0;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            flex-direction: row;
+        }
+        .menu1{
+            gap: 13px;
+        }
+        .menu1 > li{
+            font-size: 14px;
+            font-style: italic;
+            cursor: pointer;
+        }
+        .menu2{
+            gap: 20px;
+            margin-right: 60px;
+        }
+        .menu2 > li{
+            font-size: 18px;
+            cursor: pointer;
+        }
+        .menu3{
+            justify-content: center;
+            gap: 100px;
+            background-color: rgb(77, 91, 173);
+            height: 60px;
+        }
+        .menu3 > li{
+            font-size: larger;
+            color: white;
+            line-height: 60px;
+            cursor: pointer;
+        }
+        #sbox{
+            border-radius: 25px;
+            border: none;
+            padding: 10px 15px;
+            width: 400px;
+            margin-top: 8px;
+            margin-bottom: 8px;
+        }
+        .menu4{
+            min-width: 200px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            margin-top: 40px;
+        }
+        .menu4 > li{
+            background-color: white;
+            padding: 40px 20px; 
+            box-shadow: 0 4px 10px black; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            cursor: pointer; 
+            text-align: center;
+            width: 140px;
+        }
+        .menu4>li>i{
+            font-size: 40px;
+        }
+
+        .menu3 li:nth-child(6){
+            position: relative;
+            border-bottom: none;
+            cursor: none;
+        }
+        .menu3 li:nth-child(6) > i{
+            position: absolute;
+            right: 20px;
+            top: 40%;            
+        }
+        @media(max-width:768px){
+            header div{
+                visibility: hidden;
+            }
+            .fa-bars{
+                visibility: visible;
+            }
+        }
+        .fa-bars{
+            visibility: hidden;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <i class="fa-solid fa-bars"></i>
+        <div>
+            <ul class="menu1">
+                <li>마포구청</li>
+                <li>보건소</li>
+                <li>평생학습포털</li>
+                <li>동주민센터</li>
+                <li>문화관광</li>
+                <li>마포청년정보</li>
+                <li>교육의 달</li>
+                <li>마포구의회</li>
+            </ul>            
+        </div>
+        <div>
+            <ul class="menu2">
+                <li style="color: rgb(27, 55, 141);"><i class="fa-solid fa-comment"></i>  구정소실 문자알림</li>
+                <li><i class="fa-solid fa-user-lock"></i>  로그인</li>
+                <li><i class="fa-solid fa-bookmark"></i>  마이페이지</li>
+                <li><i class="fa-solid fa-globe"></i>  언어선택</li>
+            </ul>
+        </div>    
+    </header>
+    <hr>
+
+    <img style="margin-left: 60px;" src="C:\Users\JIWOO\htmlwork\img\logo_new4.png" alt="마포구">
+    <div>
+        <ul class="menu3">
+            <li>전자민원창구</li>
+            <li>소통과 참여</li>
+            <li>열린행정</li>
+            <li>마포구 소개</li>
+            <li>분야별 정보</li>
+            <li>
+                <input type="search" id="sbox">
+                <i style="color: black;"  class="fa-solid fa-magnifying-glass"></i>
+            </li>
+        </ul>
+    </div>
+
+    <ul class="menu4">
+        <li>
+            <i class="fa-solid fa-wheelchair"></i>
+            <p>사회복지</p>
+        </li>
+        <li>
+            <i class="fa-solid fa-bell"></i>
+            <p>안전마포</p>
+        </li>
+        <li>
+            <i class="fa-solid fa-piggy-bank"></i>
+            <p>일자리/경제</p>
+        </li>
+        <li>
+            <i class="fa-solid fa-lightbulb"></i>
+            <p>교육/생활체육</p>
+        </li>
+        <li>
+            <i class="fa-solid fa-car"></i>
+            <p>교통/주차</p>
+        </li>
+        <li>
+            <i class="fa-solid fa-recycle"></i>
+            <p>환경/재활용</p>   
+        </li>
+        <li>
+            <i class="fa-solid fa-building"></i>
+            <p>건축/부동산</p>
+        </li>
+        <li>
+            <i class="fa-solid fa-paw"></i>
+            <p>동물복지</p>
+        </li>
+        <li>
+            <i class="fa-solid fa-mountain-city"></i>
+            <p>아동친화도시</p>
+        </li>
+        <li>
+            <i class="fa-solid fa-house"></i>
+            <p>베이비시터하우스 어린이집</p>
+        </li>
+    </ul>
+</body>
+</html>

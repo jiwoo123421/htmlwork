@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            background-color: #eceff4;
+            display: flex;
+            justify-content: center;
+        }
+        .wrap{
+            width: 240px;
+            height: 368px;
+            background-color: white;
+            box-shadow: 0 0 10px rgb(11, 11, 11);
+        }
+        header{
+            background-color: rgb(55, 100, 167);
+            color: white;
+            height: 48px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        header h2{
+            font-size: 16px;
+        }
+        .add{
+            position: absolute;
+            right: 10px;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+        .search{
+            padding: 8px 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <header>
+            <h2>Contacts</h2>
+            <button class="add">+</button>
+        </header>
+        <div class="search">
+            <input type="text" id="search" placeholder="Search">
+        </div>
+    </div>
+</body>
+</html>

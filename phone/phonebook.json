@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Kim Minsoo",
+        "tel": "010-1234-5678",
+        "email": "minsoo@gmail.com",
+        "address": "Seoul, South Korea",
+        "img": "https://cdn.careyounews.org/news/photo/202504/3053_5064_2251.png"
+    },
+    {
+        "name": "Kang Hojun",
+        "tel": "010-8765-4321",
+        "email": "hojun@gmail.com",
+        "address": "Busan, South Korea",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8fFFug9DNc6_ue1et49oXBS8EjsXKh8BAojTg5QUPlw&s=10"
+    },
+    {
+        "name": "Lee Jisoo",
+        "tel": "010-2345-6789",
+        "email": "jisoo@gmail.com",
+        "address": "Incheon, South Korea",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgqG9i4zb-hKEJSMi666b8JOmSZBqFc6OJJNx98aShmA&s=10"
+    },
+    {
+        "name": "Park Jihyun",
+        "tel": "010-5678-1234",
+        "email": "jihyun@gmail.com",
+        "address": "Daegu, South Korea",
+        "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQa0kUWj2h0yqZZ-GuYeBmgGqP6azn2sx5jCmpzNTbOA&s=10"
+    }
+]

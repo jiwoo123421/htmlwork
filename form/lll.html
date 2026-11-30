@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        ul{
+            list-style: none;
+            text-align: center;
+            background: rgb(166, 163, 163);
+            width: 67%;
+            height: 300px;
+            padding: 20px;
+        }
+
+        #Login{
+            text-align: left;
+            color: blue;
+        }
+
+        #email, #password{
+            width: 80%;
+            height: 30px;
+            background: rgb(116, 55, 55);
+            margin-bottom: 5px;
+        }
+        li>input[type="submit"]{
+            width: 80%;
+            height: 30px;
+            background: purple;
+        }
+        #ckbox{
+            margin-bottom: 80px;
+            width: 80%;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li id="Login">Login</li>
+        <div>
+            <li>
+                <input type="email" placeholder="Email" id="email">
+            </li>
+            <li>
+                <input type="password" placeholder="Password" id="password">
+            </li>
+            <li id="ckbox">
+                <input type="checkbox" name="login">아이디 저장하기
+                <input type="checkbox" name="login">회원가입
+            </li>
+            <li><input type="submit" value="Login"></li>
+        </div>
+    </ul>
+</body>
+</html>

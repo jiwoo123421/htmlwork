@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: space-between;  
+        }
+        li{
+            border: 1px solid gray;
+            padding: 12px 8px;
+            text-align: center;
+        }
+        li:hover{
+            background-color: grey;
+            color: white;
+        }
+        @media(max-width:1024px){
+            ul{
+                background-color: lightgray;
+                font-size: 20px;
+                flex-direction: row;
+            }            
+        }
+        @media(max-width:768px){
+            ul{
+                background-color: red;
+                font-size: 40px;
+                flex-direction: column;
+            }
+        }
+        @media(max-width:600px){
+            ul{
+                background-color: green;
+                font-size: 60px;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div style="border: 1px solid red;">
+        <ul style="border: 1px solid blue;">
+            <li>학교 소개</li>
+            <li>학습 안내</li>
+            <li>방과후 안내</li>
+            <li>게시판</li>
+        </ul>        
+    </div> 
+</body>
+</html>

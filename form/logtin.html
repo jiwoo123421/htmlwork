@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        /* flex기본은 100%, px처리를 할 경우 크기 고정 */
+        .wrap{
+            display: flex;
+            width: 250px;
+            border: 1px solid red;
+        }
+        .input{
+            width: 180px;
+        }
+        .wrap>input[type="submit"]{
+            width: 50px;
+        }
+    </style>
+
+    <form method="post" action="/login_proc.html">   
+        <fieldset>
+            <legend>로그인(post)</legend>
+            <div class="wrap">
+            <div class="input">
+            <input type="text" name="id" id="id" placeholder="아이디입력">
+            <input type="password" name="password" id="password" placeholder="패스워드입력">
+            </div>
+            <input type="submit" value="로그인">
+            </div>
+        </fieldset>
+    </form>
+
+    <style>
+        .wrap2{
+            display: flex;
+        }
+        /* 하위태그가 80%일 때 상위 태그를 100%로 둘 때의 80%다. */
+        .input2{
+            width: 80%;
+        }
+        .input2>input{
+            width: 90%;
+        }
+        .wrap2>input[type="submit"]{
+            width: 15%;
+        }
+    </style>
+
+    <form method="post" action="/login_proc.html">   
+        <fieldset>
+            <legend>로그인(post)</legend>
+            <div class="wrap2">
+            <div class="input2">
+            <input type="text" name="id" id="id" placeholder="아이디입력">
+            <input type="password" name="password" id="password" placeholder="패스워드입력">
+            </div>
+            <input type="submit" value="로그인">
+            </div>
+        </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body{
+            margin: 0;
+            letter-spacing: 1px;
+        }
+        header{
+            display: flex;
+            background-color: black;
+            color: white;
+            flex-direction: row;
+            font-size: 19px;
+            justify-content: space-between;
+            height: 70px;
+        }
+
+        .logo{
+            margin-left: 10px;
+            /* 아래의 태그를 가로 중앙정렬 */
+            justify-content: center;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            width: 30%;
+            justify-content: left;
+        }
+
+        .nav{
+            display: flex;
+            list-style: none;
+            flex-direction: row;
+            align-items: center;
+            gap: 40px;
+            cursor: pointer;
+        }
+
+        .menu{
+            margin-right: 10px;
+            display: flex;
+            gap: 10px;
+            /* 아래의 태그를 세로 중앙정렬 */
+            align-items: center; 
+            cursor: pointer;
+            width: 30%;
+            justify-content: right;
+        }
+        
+        .menubar{
+            display: none;
+        }
+
+        @media(max-width:768px){
+            header{
+                height: auto;
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-around;
+            }
+            .logo{
+                display: none;
+            }
+            .nav{
+                margin: 0;
+                padding: 0;
+                flex-direction: column;
+                gap: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2><i style="font-size: 30px;" class="fa-brands fa-airbnb"></i> MYOUNGJI</h2>
+        </div>
+
+        <ul class="nav">
+            <li>회사소개</li>
+            <li>사업안내</li>
+            <li>예약안내</li>
+            <li>갤러리</li>
+            <li>게시판</li>
+        </ul>
+
+        <ul class="menu">
+            <i class="fa-solid fa-envelope"></i>
+            <i class="fa-solid fa-camera"></i>
+            <i class="fa-solid fa-user-plus"></i>
+        </ul>
+
+        <i class="fa-solid fa-bars menubar"></i>
+    </header>
+</body>
+</html>
